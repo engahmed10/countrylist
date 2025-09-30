@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">countrylist</string>
+    <string name="error_to_fetch_data">Error to fetch data</string>
+</resources>
